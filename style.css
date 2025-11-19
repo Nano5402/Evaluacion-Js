@@ -1,0 +1,38 @@
+/* Estilos generales para la página */
+body {
+    font-family: Arial, sans-serif;   /* Fuente simple y clara */
+    background-color: #f4f4f4;        /* Fondo gris suave */
+    text-align: center;               /* Todo centrado en la pantalla */
+    padding: 50px;                    /* Espacio alrededor del contenido */
+}
+
+/* Título principal */
+h1 {
+    color: #333;                      /* Color oscuro para que resalte */
+    margin-bottom: 20px;              /* Espacio debajo del título */
+}
+
+/* Texto de introducción */
+p {
+    margin-bottom: 30px;              /* Espacio debajo del párrafo */
+    color: #555;                      /* Color gris medio */
+}
+
+/* Estilos para los botones */
+button {
+    display: inline-block;            /* Que se pongan en fila */
+    margin: 10px;                     /* Espacio entre cada botón */
+    padding: 12px 24px;               /* Tamaño interno (más grande = más cómodo) */
+    font-size: 16px;                  /* Tamaño de letra legible */
+    border: none;                     /* Sin borde feo */
+    border-radius: 6px;               /* Bordes redondeados para que se vean modernos */
+    background-color: #0078d7;        /* Azul bonito */
+    color: white;                     /* Letras blancas para contraste */
+    cursor: pointer;                  /* Que aparezca la manito al pasar encima */
+    transition: background-color 0.3s ease; /* Animación suave al cambiar color */
+}
+
+/* Efecto cuando pasas el mouse por encima */
+button:hover {
+    background-color: #005a9e;        /* Azul más oscuro al hacer hover */
+}
